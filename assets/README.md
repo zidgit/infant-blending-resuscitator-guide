@@ -1,0 +1,1 @@
+Upload the original instruction-sheet photo into this folder with the exact filename `panduan-infant-blending-resuscitator.jpg`. The website's index.html references that path. Keep the original image unaltered; the README can be deleted after upload.

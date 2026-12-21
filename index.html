@@ -25,7 +25,7 @@ footer{text-align:center;color:var(--muted);font-size:.78rem;padding:0 16px 28px
 <header><div class="wrap"><div class="kicker">Panduan operasional alat</div><h1>Infant Blending Resuscitator</h1><p>Panduan visual penggunaan alat. Pindai QR Code pada unit untuk membuka halaman ini melalui smartphone.</p></div></header>
 <main class="wrap">
 <section class="card"><div class="intro"><div><h2>Petunjuk penggunaan</h2><p>Foto panduan asli ditampilkan agar urutan dan keterangan produsen tetap terjaga.</p></div><span class="tag">10 tahapan</span></div>
-<div class="visual"><img id="guide" src="assets/panduan-infant-blending-resuscitator.jpg" alt="Foto panduan asli penggunaan Infant Blending Resuscitator, berisi sepuluh tahapan" title="Ketuk untuk memperbesar"><div class="actions"><button class="btn primary" id="enlarge">Perbesar panduan</button><a class="btn secondary" href="assets/panduan-infant-blending-resuscitator.jpg" download>Unduh gambar</a></div></div></section>
+<div class="visual"><img id="guide" src="panduan-infant-blending-resuscitator.jpg" alt="Foto panduan asli penggunaan Infant Blending Resuscitator, berisi sepuluh tahapan" title="Ketuk untuk memperbesar"><div class="actions"><button class="btn primary" id="enlarge">Perbesar panduan</button><a class="btn secondary" href="panduan-infant-blending-resuscitator.jpg" download>Unduh gambar</a></div></div></section>
 <section class="card steps"><h2>Ringkasan tahapan</h2><div class="grid">
 <div class="step"><span class="n">1</span><div><b>Periksa indikator baterai</b><small>Pastikan daya baterai mencukupi.</small></div></div>
 <div class="step"><span class="n">2</span><div><b>Pasang aksesori Mixsafe dan sambungan O₂</b><small>Hubungkan aksesori serta sumber oksigen sesuai panduan.</small></div></div>
@@ -39,7 +39,7 @@ footer{text-align:center;color:var(--muted);font-size:.78rem;padding:0 16px 28px
 <div class="step"><span class="n">10</span><div><b>Isi ulang baterai</b><small>Perhatikan indikator pengisian baterai.</small></div></div>
 </div><div class="note"><b>Catatan keselamatan:</b> Halaman ini merupakan media akses panduan visual untuk edukasi/prototipe, bukan pengganti pelatihan, SOP fasilitas, atau instruksi resmi produsen. Pengaturan parameter dan penggunaan pada pasien harus mengikuti instruksi resmi alat serta keputusan tenaga kesehatan yang berwenang.</div></section>
 </main><footer>Dokumentasi panduan visual · Infant Blending Resuscitator</footer>
-<div id="zoom" role="dialog" aria-modal="true" aria-label="Panduan diperbesar"><button class="btn" id="close">Tutup ✕</button><img src="assets/panduan-infant-blending-resuscitator.jpg" alt="Panduan penggunaan diperbesar"></div>
+<div id="zoom" role="dialog" aria-modal="true" aria-label="Panduan diperbesar"><button class="btn" id="close">Tutup ✕</button><img src="panduan-infant-blending-resuscitator.jpg" alt="Panduan penggunaan diperbesar"></div>
 <script>
 const z=document.getElementById('zoom');const open=()=>z.classList.add('open'),close=()=>z.classList.remove('open');document.getElementById('guide').onclick=open;document.getElementById('enlarge').onclick=open;document.getElementById('close').onclick=close;z.onclick=e=>{if(e.target===z)close()};document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 </script></body></html>
